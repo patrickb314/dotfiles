@@ -7,6 +7,9 @@
 // custom settings, run the `open default settings` command
 // from the command palette or from `Zed` application menu.
 {
+  "minimap": {
+    "max_width_columns": 80
+  },
   "soft_wrap": "editor_width",
   "vim_mode": true,
   "base_keymap": "Zed",
@@ -24,7 +27,7 @@
   "edit_predictions": {
     "ollama": {
       "api_url": "http://localhost:11434",
-      "model": "qwen3-coder:30b",
+      "model": "qwen3.6:27b",
       "prompt_format": "qwen",
       "max_output_tokens": 512
     },
@@ -46,14 +49,6 @@
           "supports_tools": true,
           "supports_thinking": true,
           "supports_images": true
-        },
-        {
-          "name": "qwen3-coder:30b",
-          "display_name": "Qwen3 Coder 30B",
-          "max_tokens": 32768,
-          "supports_tools": true,
-          "supports_thinking": false,
-          "supports_images": false
         }
       ]
     }

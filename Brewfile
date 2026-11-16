@@ -73,6 +73,8 @@ brew "ispell"
 brew "markdown-oxide"
 # Markdown language server Claude Code drives for ordinary documents
 brew "marksman"
+# Source code documentation
+brew "doxygen"
 # LaTeX language server; the TeX distribution itself is the `mactex-no-gui` cask
 brew "texlab"
 # XML security library

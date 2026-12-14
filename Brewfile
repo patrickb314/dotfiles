@@ -1,5 +1,3 @@
-# Superset and friends
-tap "anomalyco/tap"
 # Basic compilation tools
 brew "cmake"
 # And its documentation
@@ -113,12 +111,14 @@ brew "vscode-langservers-extracted"
 brew "zizmor"
 # Password manager that keeps all passwords secure behind one password
 brew "lastpass-cli"
+# LibreOffice for agents to use for manipulating office files
+cask "libreoffice"
 # Terminal-based AI coding assistant
 cask "claude-code@latest"
 # OpenAI's coding agent that runs in your terminal
 cask "codex"
 # Terminal for orchestrating agents
-cask "superset"
+cask "paradev"
 # App to build and share containerised applications and microservices
 # cask "docker-desktop"
 # TeX for papers and talks, without the GUI front ends

@@ -6,6 +6,8 @@ brew "cmake-docs"
 brew "neocmakelsp"
 # C source formatting
 brew "clang-format"
+# C plus plus file checking
+brew "cpplint"
 # `clangd`, the C/C++ language server Zed drives
 brew "llvm"
 # Non-make build system for cmake/etc.
